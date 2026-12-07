@@ -12,8 +12,8 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="LTRData.DiscUtils.Containers" Version="1.0.51" />
-    <PackageReference Include="LTRData.DiscUtils.FileSystems" Version="1.0.51" />
+    <PackageReference Include="LTRData.DiscUtils.Containers" Version="1.0.92" />
+    <PackageReference Include="LTRData.DiscUtils.FileSystems" Version="1.0.92" />
     <PackageReference Include="Terminal.Gui" Version="1.17.1" />
   </ItemGroup>
 
